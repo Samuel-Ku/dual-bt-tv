@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BT Volume</string>
+    <string name="quick_panel_label">BT Volume: швидка панель</string>
+    <string name="quick_panel_description">Показує гучність навушників поверх відео за клавішею пульта.</string>
+
+    <string name="title_volume">Гучність навушників</string>
+    <string name="hint_remote">Пульт: ▲▼ — вибір пари, ◀▶ або VOL — гучність (утримуйте — швидше)</string>
+    <string name="btn_add">Додати навушники</string>
+    <string name="btn_cancel">Скасувати</string>
+    <string name="initial_status">Натисніть «Додати навушники», щоб долучити другу пару.</string>
+    <string name="bt_unavailable">Bluetooth недоступний на цьому пристрої.</string>
+    <string name="panel_button">Панель: %1$s</string>
+    <string name="quick_panel_on">Швидка панель: натисніть «%1$s» під час перегляду HDMI або відео.</string>
+    <string name="quick_panel_off">Швидка панель вимкнена: увімкніть службу спецможливостей BT Volume.</string>
+    <string name="quick_key_dialog_title">Клавіша швидкої панелі</string>
+    <string name="bt_disabled">Bluetooth вимкнено.</string>
+    <string name="a2dp_not_ready">Сервіс A2DP ще не готовий. Спробуйте ще раз.</string>
+    <string name="already_connected">Вже підключено %1$d пари. Більше не додаю.</string>
+    <string name="no_paired">Немає спарених навушників, які можна додати.</string>
+    <string name="pair_default_name">Навушники</string>
+    <string name="connected_pairs">Підключено пар: %1$d із %2$d %3$s</string>
+    <string name="adding">Додаю: %1$s… Першу пару не змінено.</string>
+    <string name="add_failed_first_kept">Не вдалося додати %1$s. Першу пару залишено без змін.</string>
+    <string name="a2dp_unavailable_first_kept">Сервіс A2DP недоступний. Першу пару залишено без змін.</string>
+    <string name="added_but_previous_lost">Додано %1$s, але попередня пара більше не в списку підключених. Підключено: %2$s</string>
+    <string name="add_success">Додано: %1$s. Першу пару збережено. Підключено пар: %2$d %3$s</string>
+    <string name="add_failed_unavailable">Не вдалося додати %1$s: пристрій недоступний. Першу пару залишено без змін.</string>
+    <string name="add_failed_timeout">Не вдалося додати %1$s: час очікування вичерпано. Першу пару залишено без змін.</string>
+    <string name="row_content_description">%1$s, %2$d%%</string>
+
+    <string name="panel_close_hint">BACK — закрити</string>
+    <string name="panel_footer">◀ ▶ / VOL — гучність    ▲ ▼ — пара</string>
+
+    <string name="key_red">Червона</string>
+    <string name="key_green">Зелена</string>
+    <string name="key_yellow">Жовта</string>
+    <string name="key_blue">Синя</string>
+    <string name="key_info">Info (i)</string>
+    <string name="key_guide">Guide</string>
+    <string name="key_menu">Меню</string>
+    <string name="key_captions">Субтитри (CC)</string>
+    <string name="key_settings">Налаштування</string>
+    <string name="key_default">Клавіша %1$d</string>
+</resources>
